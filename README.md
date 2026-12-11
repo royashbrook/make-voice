@@ -32,6 +32,7 @@ then ask it to make your voice. it is the same walk-through, with two difference
 3. if a tool rewrote some of your stuff, that can be its own audience. it doesn't get to teach the core of your voice though.
 4. it drafts. it never sends anything for you.
 5. the voice file has rules and made-up examples in it. it doesn't keep your samples.
+6. so how good is it? a draft with the voice file sounds a lot more like you than a draft with no help. if you don't mind pasting a few of your own messages next to the voice file, it gets closer still.
 
 ## read this first
 
