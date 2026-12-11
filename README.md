@@ -12,6 +12,19 @@ you don't need a terminal, an account or an install. it takes 30 to 45 minutes.
 2. paste it into a new chat.
 3. answer what it asks.
 
+## or add it as a skill
+
+if your agent loads skills, you can install this instead of pasting it. this repo is the skill folder. so clone it into the place your agent keeps skills. for claude code that is:
+
+```
+git clone https://github.com/royashbrook/make-voice ~/.claude/skills/make-voice
+```
+
+then ask it to make your voice. it is the same walk-through, with two differences.
+
+1. you can point it at files with your writing. it asks first, and it reads only the files you name.
+2. at the end it saves your voice as its own skill, like `sam-voice`. it asks where before it writes, and it writes that one file.
+
 ## some things to know
 
 1. it only makes your voice. if you ask it for someone else's, it says no.
