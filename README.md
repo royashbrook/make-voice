@@ -23,7 +23,7 @@ git clone https://github.com/royashbrook/make-voice ~/.claude/skills/make-voice
 then ask it to make your voice. it is the same walk-through, with two differences.
 
 1. you can point it at files with your writing. it asks first, and it reads only the files you name.
-2. at the end it saves your voice as its own skill, like `sam-voice`. it asks where before it writes, and it writes that one file.
+2. at the end your voice is its own skill, like `sam-voice`. it asks where to put it. it only makes a new folder and never writes over one that is there. if it can't do that safely, it gives you the whole file and the path, and you save it.
 
 ## some things to know
 

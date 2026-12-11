@@ -9,7 +9,7 @@ the walk-through is `make-voice.md`, in this folder. read that whole file now an
 
 if `make-voice.md` is not in this folder, stop and tell the person. do not run the walk-through from memory.
 
-you need two things and no more: read a file the person names, and write one new file. no command, no network call, no install.
+you need little: read a file the person names, and at the end make one new folder with one new file in it. no network call, no install.
 
 ## samples from files (step 3)
 
@@ -23,16 +23,13 @@ pasting still works. the person may also name files that hold their writing.
 6. if a file holds a secret, say so and leave that part out.
 7. never change, move, copy or delete a file they point you at.
 
-## saving the result (step 7)
+## the result is a skill file (step 7)
 
-do step 7 as written up to the code block: ask for the name, build the voice file, check it against the samples, print it in one code block. then leave out the lines `make-voice.md` says to tell them after the code block. in the same message, right after the code block, ask where to save it (item 2 below). do not wait for them to bring up saving.
+do step 7 as written, with three changes.
 
-1. make a short name from the name they gave: lowercase letters, digits and hyphens only, with everything else dropped. "Alex: work" becomes `alex-work`. if nothing is left, the short name is `my`. the skill is `<short name>-voice`. the name they gave stays as it is on the `# voice:` line inside the file.
-2. ask where their skills live. if you know the skills folder for the agent you are running in, name that path and ask for a yes. if you do not know it, say so, and offer the folder you are in so they can move it later. write nothing before they answer.
-3. the place is one new folder, `<short name>-voice`, and you write one file in it, `SKILL.md`. you write nowhere else: no other folder, no settings file, no memory or instructions file.
-4. check before you write, in two ways, at the exact place they approved. first, try to read `<short name>-voice/SKILL.md` there. if the read returns anything, it exists. second, list the names directly inside the folder they approved and look for `<short name>-voice`. a search that finds nothing is not a check. only a failed read and a listing without the name mean it is clear.
-5. if anything by that name is already there (a folder, a file or a link), do not write to it, into it or through it, and never replace it. tell them, and ask: pick another name, or stop. if you cannot do both checks, or cannot write a new folder safely, write nothing. the printed code block is their copy, and they can save it by hand.
-6. `SKILL.md` is this header, then the voice file exactly as you printed it. only the `name:` line changes. the description is fixed text: copy it as it is, and put no name in it.
+**the name.** after they give the name, make a short name from it: lowercase letters, digits and hyphens only, with everything else dropped. "Alex: work" becomes `alex-work`. if nothing is left, the short name is `my`. the skill is `<short name>-voice`. the name they gave stays as it is on the `# voice:` line.
+
+**the block.** the one code block you print is the complete skill file: this header first, then the voice file. only the `name:` line changes. the description is fixed text. copy it as it is and put no name in it.
 
 ```
 ---
@@ -41,12 +38,31 @@ description: draft text in my own voice, from rules built with make-voice. use w
 ---
 ```
 
-7. the file holds the voice file and that header, and nothing else. no samples, no quotes from samples, no file paths, no notes from this chat. ground rule 5 covers the file on disk the same as the printed one.
-8. after writing, read the file back once and tell them the full path. if your write tool says it changed a file that was already there, say so plainly in that same message: something was written over.
+the block holds that header and the voice file, and nothing else. no samples, no quotes from samples, no file paths, no notes from this chat.
 
-the save block is still printed in the chat when they say "save". do not write it to a file.
+**after the block.** leave out the lines `make-voice.md` says to tell them after the code block. in the same message, ask where their skills live. if you know the skills folder for the agent you are running in, name that path and ask for a yes. if you do not know it, say so, and offer the folder you are in so they can move it later. do not wait for them to bring it up.
 
-## after it is saved
+## saving it
+
+the file goes to `<the folder they approved>/<short name>-voice/SKILL.md`. whether you write it or they do depends on one thing: can you make that new folder in a way that fails when the name is already taken?
+
+**if you can** (for example a shell where you run plain `mkdir` on that one path, with no flags):
+
+1. make the folder that way. never use a form that succeeds when the folder is already there, such as `mkdir -p`.
+2. if it fails, the name is taken or the place is not there. do not look at what is there. do not read it, list it or open it. tell them it failed, and ask: another name, or stop.
+3. if it works, the folder is new and empty. write `SKILL.md` in it, with exactly the block you printed. that is the only file you write.
+4. read your own file back once and tell them the full path.
+
+**if you cannot** (you only have a write-file tool, which can replace a file that is already there, or you are not sure):
+
+1. write nothing. do not check the place either: no read, no listing, no search there. another person's file is not yours to open just to learn it exists.
+2. tell them the exact path to save it at, `<the folder they approved>/<short name>-voice/SKILL.md`, and that the block above is the whole file. they make the folder and paste it in.
+
+checking first and then writing with a tool that can replace is not safe. a check can be wrong, and a notice afterward does not bring a file back. so there is no third way.
+
+you write nowhere else, ever: no other folder, no settings file, no memory or instructions file. the save block is still printed in the chat when they say "save". it is never written to a file.
+
+## after that
 
 tell them, in a few lines:
 
