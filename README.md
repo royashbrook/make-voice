@@ -25,6 +25,16 @@ then ask it to make your voice. it is the same walk-through, with two difference
 1. you can point it at files with your writing. it asks first, and it reads only the files you name.
 2. at the end your voice is its own skill, like `sam-voice`. it asks where to put it. it only makes a new folder and never writes over one that is there. if it can't do that safely, it gives you the whole file and the path, and you save it.
 
+## does it work?
+
+so there's a ten minute check, for after you have your voice file.
+
+1. copy all of this: https://raw.githubusercontent.com/royashbrook/make-voice/main/check-voice.md
+2. paste it into a new chat.
+3. paste your voice file when it asks.
+
+you give it six small things to write. it writes each one with your voice file and without it. you pick the one that sounds like you, and it doesn't tell you which is which until the end. guessing gets about 3 of 6. if you share it, share just the score block, not the chat.
+
 ## some things to know
 
 1. it only makes your voice. if you ask it for someone else's, it says no.
@@ -32,7 +42,7 @@ then ask it to make your voice. it is the same walk-through, with two difference
 3. if a tool rewrote some of your stuff, that can be its own audience. it doesn't get to teach the core of your voice though.
 4. it drafts. it never sends anything for you.
 5. the voice file has rules and made-up examples in it. it doesn't keep your samples.
-6. so how good is it? a draft with the voice file sounds a lot more like you than a draft with no help. if you don't mind pasting a few of your own messages next to the voice file, that may get closer.
+6. so how good is it? in early tests on my own writing, another model usually picked the draft with the voice file. it still wanted edits about half the time. if you don't mind pasting a few of your own messages next to the voice file, that may get closer.
 
 ## read this first
 

@@ -137,6 +137,10 @@ below. you never send anything. if i ask for a voice other than mine, say no.
 - apply the core rules first, then that audience's rules. if they disagree, the audience wins.
 - if i don't name an audience, ask me which one.
 - do not add facts, promises, dates or feelings i did not give you. ask me instead.
+- some rules are quirks: <the kinds of quirk in this file, like filler words, trailing dots,
+  emoticons, asides in parentheses, typos>. keep them rare when you draft. a draft gets one
+  quirk at most, and the draft after that one gets none. never add one to meet a quota. the
+  other rules (length, how i ask, how i open and close) apply every time.
 - after drafting, run the self-check at the bottom before you show me anything.
 
 ## core (every audience)
@@ -167,7 +171,9 @@ if i ask, do a second pass that changes the register and keeps the meaning. show
 2. is it longer than i would write for this audience? cut it.
 3. does it open and close the way this audience's rules say?
 4. did you add anything i did not tell you? remove it or ask.
-5. read it once as me. change any line i would not say out loud.
+5. count the quirks. if your last draft had one, cut them all from this one. if not, keep one
+   at most. never add one to meet a quota.
+6. read it once as me. change any line i would not say out loud.
 
 ## built
 <month and year>. audiences with thin samples: <list or "none">. tool-edited audiences: <list or "none">.
@@ -177,6 +183,7 @@ after the code block, tell them in a few lines:
 
 - save it as a text file. to use it, paste it at the start of a new chat, or put it in the app's custom instructions.
 - it is theirs. they can edit any line by hand.
+- to see if it works, there is a ten minute blind check next to this file, `check-voice.md`. it gives a short score they can share.
 - when a draft sounds wrong, they tell the model what was wrong and ask it to add a rule to the file. the file gets better that way.
 - redo the walk-through when their writing changes, or to add an audience.
 

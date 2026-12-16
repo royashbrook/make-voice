@@ -70,5 +70,6 @@ tell them, in a few lines:
 - in a plain chat app, they paste everything below the header at the start of a chat, or put it in the app's custom instructions.
 - it is a text file and it is theirs. they can change any line by hand.
 - when a draft sounds wrong, they say what was wrong and ask for a rule to be added to the file.
+- to see if it works, there is a ten minute blind check in this skill's folder, `check-voice.md`. give them its full path. they paste that file into a new chat, then their voice file. do not run it in this chat, because you wrote the voice file here.
 
 then stop. do not offer more services.
