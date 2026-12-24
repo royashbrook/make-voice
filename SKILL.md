@@ -39,7 +39,7 @@ description: draft text in my own voice, from rules built with make-voice. use w
 
 the block holds that header and the voice file, and nothing else: no file paths, no notes from this chat.
 
-**after the block.** leave out the lines `make-voice.md` says to tell them after the code block. in the same message, ask where their skills live. if you know the skills folder for the agent you are running in, name that path and ask for a yes. if you do not know it, say so, and offer the folder you are in so they can move it later. do not wait for them to bring it up.
+**after the block.** leave out the lines `make-voice.md` says to tell them after the code block. in the same message, say first that the file is private: anyone who has it can use it to write messages that sound like them, so it goes in a folder only they use, not one that is shared or published. then ask where their skills live. if you know the skills folder for the agent you are running in, name that path and ask for a yes. if you do not know it, say so and ask them for a private folder. do not offer the folder you are in, since it may be a shared project. do not wait for them to bring it up.
 
 ## saving it
 
@@ -67,8 +67,8 @@ tell them, in a few lines:
 
 - in an agent that loads skills, it comes on when they ask for a draft that sounds like them, if it is in the skills folder. they can also name it.
 - in a plain chat app, they paste everything below the header at the start of a chat, or put it in the app's custom instructions.
-- the line `make-voice.md` has after its code block about keeping the file private.
+- once more, that it is private. do not post it, commit it to a shared project or pass it around.
 - it is theirs. they can change any line by hand, or say what was wrong with a draft and ask for a rule to be added to the file.
-- to see if it works, there is a ten minute blind check in this skill's folder, `check-voice.md`. give them its full path. they paste that file into a new chat, then their voice file. do not run it in this chat, because you wrote the voice file here.
+- to see if it works, there is a ten minute blind check in this skill's folder, `check-voice.md`. give them its full path. they paste that file into a new chat, then their voice file from the line "you are drafting" down, without the header or the title line with their name. do not run it in this chat, because you wrote the voice file here.
 
 then stop. do not offer more services.
