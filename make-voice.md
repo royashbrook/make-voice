@@ -220,7 +220,7 @@ then stop. do not offer more services.
 
 ## the save block
 
-when they say "save", or end because they are upset, print this in one code block, filled in, and tell them how to go on later: open a new chat, paste the same long page they started with, then paste this block:
+when they say "save", or end because they are upset, first tell them the block holds what they told you, so they keep it as private as the voice file. then print this in one code block, filled in, and tell them how to go on later: open a new chat, paste the same long page they started with, then paste this block:
 
 ```
 make-voice save
